@@ -51,7 +51,7 @@ def test_7_nombre_con_numeros():
     possitive_assert(current_kit_body)
 
 def test_8_sin_parametros():
-    current_kit_body = get_kit_body(data.test_8)
+    current_kit_body = {}
     negative_assert(current_kit_body)
 
 def test_9_diferente_parametro():
